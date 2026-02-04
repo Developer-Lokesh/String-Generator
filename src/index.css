@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+@layer utilities {
+  .bodyColor {
+    background: #032dff;
+    background: linear-gradient(120deg, rgba(3, 45, 255, 1) 0%, rgba(171, 255, 251, 1) 0%, rgba(211, 243, 204, 1) 0%, rgba(212, 252, 255, 1) 0%, rgba(247, 219, 146, 1) 32%, rgba(209, 255, 168, 1) 53%, rgba(255, 179, 185, 1) 77%, rgba(173, 209, 255, 1) 100%);
+  }
+  .boxShadow{
+    box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px, rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
+  }
+}
